@@ -205,7 +205,7 @@ public class KingBaseValueConverter extends JdbcValueConverters {
      */
     @Override
     protected Object convertTinyInt(Column column, Field fieldDefn, Object data) {
-       // return super.convertTinyInt(column, fieldDefn, data);
+        // return super.convertTinyInt(column, fieldDefn, data);
         return convertValue(column, fieldDefn, data, BYTE_FALSE, (r) -> {
             if (data instanceof Byte) {
                 r.deliver(data);
